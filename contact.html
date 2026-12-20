@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Assya Rabhi</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar md:navbar-expand">
+        <div class="container d-flex justify-content-between align-items-center">
+          <a class="navbar-brand" href="index.html">Assya Rabhi</a>
+          <div class="d-flex align-items-center gap-5">
+            <button class="btn-mode" type="button">Mode clair</button>
+            <button
+              class="btn-icon navbar-toggler"
+              type="button"
+              data-bs-toggle="drawer"
+              data-bs-target="#menu"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="menu">
+              <div class="drawer-header">
+                <h5 class="drawer-title">Menu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer"></button>
+              </div>
+              <div class="drawer-body">
+                <ul class="nav navbar-nav ms-auto">
+                  <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                  <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                  <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+              </div>
+            </dialog>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container py-9">
+      <section class="mb-9">
+        <p class="surtitre">Contact</p>
+        <h1>Me contacter</h1>
+        <p class="accroche">Un message, une question, une proposition : écris-moi.</p>
+      </section>
+
+      <section class="row g-5">
+        <div class="md:col-7">
+          <div class="card">
+            <form class="d-flex flex-column gap-5">
+              <div class="form-field">
+                <label for="nom" class="form-label">Votre nom</label>
+                <input type="text" class="form-control" id="nom" name="nom" required />
+              </div>
+              <div class="form-field">
+                <label for="email" class="form-label">Votre e-mail</label>
+                <input type="email" class="form-control" id="email" name="email" required />
+              </div>
+              <div class="form-field">
+                <label for="message" class="form-label">Votre message</label>
+                <textarea class="form-control" id="message" name="message" required></textarea>
+              </div>
+              <button type="submit" class="btn-solid theme-primary align-self-end">Envoyer</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="md:col-5">
+          <div class="card">
+            <h3>Mes liens</h3>
+            <ul class="liens">
+              <li><a href="https://github.com/assyarabhi321" target="_blank">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/assya-rabhi" target="_blank">LinkedIn</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>Assya Rabhi - Portfolio 2026</p>
+      </div>
+    </footer>
+
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
