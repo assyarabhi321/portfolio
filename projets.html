@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="fr" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projets - Assya Rabhi</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar md:navbar-expand">
+        <div class="container d-flex justify-content-between align-items-center">
+          <a class="navbar-brand" href="index.html">Assya Rabhi</a>
+          <div class="d-flex align-items-center gap-5">
+            <button class="btn-mode" type="button">Mode clair</button>
+            <button
+              class="btn-icon navbar-toggler"
+              type="button"
+              data-bs-toggle="drawer"
+              data-bs-target="#menu"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="menu">
+              <div class="drawer-header">
+                <h5 class="drawer-title">Menu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer"></button>
+              </div>
+              <div class="drawer-body">
+                <ul class="nav navbar-nav ms-auto">
+                  <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                  <li class="nav-item"><a class="nav-link active" href="projets.html">Projets</a></li>
+                  <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+              </div>
+            </dialog>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container py-9">
+      <section class="mb-7">
+        <p class="surtitre">Projets</p>
+        <h1 id="titre-projets">Mes projets</h1>
+        <p class="accroche">Des jeux en C, de l'électronique embarquée, des simulations en Python et un déploiement Linux avec Docker.</p>
+      </section>
+
+      <section class="d-flex flex-wrap gap-3 mb-7">
+        <button type="button" class="filtre actif" id="filtre-tous">Tous</button>
+        <button type="button" class="filtre" id="filtre-ia">Data et IA</button>
+        <button type="button" class="filtre" id="filtre-c">Programmation C</button>
+        <button type="button" class="filtre" id="filtre-elec">Électronique et embarqué</button>
+        <button type="button" class="filtre" id="filtre-python">Simulation Python</button>
+        <button type="button" class="filtre" id="filtre-linux">Linux et Docker</button>
+      </section>
+
+      <section class="row g-5 align-items-start">
+        <div class="col-12 sm:col-6 md:col-4 d-flex flex-column gap-5">
+          <div id="vocalmed">
+            <article class="card">
+           
+            <div class="card-body">
+              <p class="date">En cours</p>
+              <h3 class="card-title">VocalMed-AI</h3>
+              <p class="card-text">Dépister certaines pathologies à partir d'un simple enregistrement vocal.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <span class="badge">Python</span> <span class="badge">PyTorch</span> <span class="badge">Librosa</span> <span class="badge">XGBoost</span> <span class="badge">Streamlit</span>
+              </div>
+              <div class="details">
+                <div>
+                  <h4>Objectif</h4>
+                  <p>Transformer un son brut en un outil d'aide au pré-diagnostic explicable.</p>
+                </div>
+                <div>
+                  <h4>Contexte</h4>
+                  <p>Un prototype d'IA médicale qui analyse les micro-vibrations de la voix (biomarqueurs acoustiques) pour repérer des signes précoces de maladies neurologiques, comme Parkinson.</p>
+                </div>
+                <div>
+                  <h4>Approche et stack</h4>
+                  <p>Traitement du signal audio (spectrogrammes Mel), Deep Learning avec PyTorch, interprétabilité avec Grad-CAM, interface avec Streamlit.</p>
+                </div>
+                <div class="competences">
+                  <h4>Compétences acquises</h4>
+                  <div class="d-flex flex-wrap gap-3">
+                    <span class="badge">Traitement du signal audio</span> <span class="badge">Deep Learning</span> <span class="badge">Interprétabilité</span>
+                  </div>
+                </div>
+              </div>
+              <p class="indice">Cliquer pour voir le détail</p>
+            </div>
+            </article>
+          </div>
+
+          <div id="super-pang">
+            <article class="card">
+  
+            <div class="card-body">
+              <p class="date">2026 . Programmation C</p>
+              <h3 class="card-title">Super Bulle Pang – Jeu d'arcade 2D développé en C</h3>
+              <p class="card-text">Un shoot'em up programmé en C avec la bibliothèque Allegro 4.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <span class="badge">C</span> <span class="badge">Allegro 4</span>
+              </div>
+              <div class="details">
+                <img src="assets/super-pang.jpg" alt="Super Pang ECE" />
+                <div>
+                  <h4>Objectif</h4>
+                  <p>Concevoir et développer en langage C (avec la bibliothèque graphique Allegro 4) un jeu d'action de type shoot'em up vertical. 
+                    L'enjeu principal était de bâtir une architecture logicielle modulaire et maintenable, en assurant une séparation stricte entre la logique métier (physique des rebonds, collisions, règles), le rendu graphique et la gestion des entrées utilisateur (IHM).</p>
+                </div>
+                <div class="competences">
+                  <h4>Compétences acquises</h4>
+                  <div class="d-flex flex-wrap gap-3">
+                    <span class="badge">C</span> <span class="badge">Allegro 4</span> <span class="badge">Logique de jeu</span><span class="badge">Architecture modulaire (MVC)</span><span class="badge">Structures de données</span><span class="badge">Gestion des collisions</span>
+                  </div>
+                </div>
+              </div>
+              <p class="indice">Cliquer pour voir le détail</p>
+            </div>
+            </article>
+          </div>
+
+          <div id="ece-hero">
+            <article class="card">
+            
+            <div class="card-body">
+              <p class="date">2026 . Électronique Analogique</p>
+              <h3 class="card-title">ECE Hero - Piano interactif avec interface graphique</h3>
+              <p class="card-text">Un piano analogique avec un NE555 et un jeu de rythme sous Processing.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <span class="badge">NE555</span> <span class="badge">Arduino Nano</span> <span class="badge">Processing</span>
+              </div>
+              <div class="details">
+                <img src="assets/ece-hero.jpg" alt="ECE Hero" />
+                <div>
+                  <h4>Objectif</h4>
+                  <p>Concevoir, prototyper et valider un système complet inspiré de Guitar Hero, associant un instrument de musique électronique (sur breadboard) à une interface graphique interactive. 
+                    Le défi consistait à générer des notes de musique réelles via un circuit analogique, mesurer leur fréquence en temps réel avec un microcontrôleur Arduino Nano, puis transmettre les données par liaison série USB vers un jeu développé sous Processing.</p>
+                </div>
+                
+                <div>
+                  <h4>Architecture matérielle</h4>
+                  <p>Piano analogique construit autour d'un NE555, relié à une carte Arduino Nano.</p>
+                </div>
+                <div>
+                  <h4>Architecture logicielle</h4>
+                  <p>Interface de type Piano Tiles réalisée sous Processing.</p>
+                </div>
+                <div class="competences">
+                  <h4>Compétences acquises</h4>
+                  <div class="d-flex flex-wrap gap-3">
+                    <span class="badge">Électronique analogique</span> <span class="badge">Arduino</span> <span class="badge">Processing (Java)</span><span class="badge">Oscilloscope & GBF</span><span class="badge">Prototypage Breadboard</span><span class="badge">Amplification audio (MOSFET)</span><span class="badge">Interruptions & Timers</span>
+                  
+                </div>
+              </div>
+              <p class="indice">Cliquer pour voir le détail</p>
+            </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="col-12 sm:col-6 md:col-4 d-flex flex-column gap-5">
+          <div id="docker">
+            <article class="card">
+            
+            <div class="card-body">
+              <p class="date">2026 . Linux et Docker</p>
+              <h3 class="card-title">Déploiement Linux et Docker</h3>
+              <p class="card-text">Un site déployé sur un serveur Linux dans un conteneur Docker.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <span class="badge">Linux</span> <span class="badge">Docker</span> <span class="badge">Bash</span> <span class="badge">GitHub</span>
+              </div>
+              <div class="details">
+                <img src="assets/docker1.jpg" alt="Déploiement Linux et Docker" />
+                <img src="assets/docker2.jpg" alt="Déploiement Linux et Docker" />
+
+                <div>
+                  <h4>Objectif</h4>
+                  <p>Déployer un site sur un serveur Linux, dans un conteneur Docker, avec nos propres scripts.</p>
+                </div>
+                <div>
+                  <h4>Contexte</h4>
+                  <p>Projet final du module Linux et environnement de développement IA, en équipe de quatre, avec un dépôt GitHub géré comme en entreprise : issues, branches, pull requests et revues.</p>
+                </div>
+                <div>
+                  <h4>Architecture matérielle</h4>
+                  <p>Un serveur Linux (Ubuntu) qui fait tourner le conteneur.</p>
+                </div>
+                <div>
+                  <h4>Architecture logicielle</h4>
+                  <p>Un conteneur Docker qui sert le site, deux scripts Bash (déploiement et statistiques) et un workflow GitHub Actions qui construit l'image à chaque pull request.</p>
+                </div>
+                <div>
+                  <h4>Ma contribution</h4>
+                  <p>J'ai réalisé le site et rédigé le README.</p>
+                </div>
+                <div class="competences">
+                  <h4>Compétences acquises</h4>
+                  <div class="d-flex flex-wrap gap-3">
+                    <span class="badge">Linux en ligne de commande</span> <span class="badge">Docker</span> <span class="badge">Bash</span> <span class="badge">Git et GitHub</span> <span class="badge">Travail en équipe</span>
+                  </div>
+                </div>
+                <div class="competences">
+                  <a href="https://github.com/projet-final-YMGA/projet-final" target="_blank" class="btn-outline theme-primary">Voir le dépôt GitHub</a>
+                </div>
+              </div>
+              <p class="indice">Cliquer pour voir le détail</p>
+            </div>
+            </article>
+          </div>
+
+          <div id="ece-heroes">
+            <article class="card">
+            <div class="card-body">
+              <p class="date">2025-2026 . Programmation C</p>
+              <h3 class="card-title">ECE Heroes — Jeu de type Match-3 en C</h3>
+              <p class="card-text">Un jeu de type Match-3 programmé en C.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <span class="badge">C</span>
+              </div>
+              <div class="details">
+                <img src="assets/ece-heroes.jpg" alt="ECE Heroes" />
+                <div>
+                  <h4>Objectif</h4>
+                  <p>Concevoir et développer en langage C sur le terminal Windows, un jeu vidéo de type Match-3 inspiré de Candy Crush et Farm Heroes Saga.
+                     L'enjeu principal était de bâtir une architecture logicielle modulaire séparant strictement le moteur de jeu de l'interface homme-machine (IHM), tout en intégrant des mécaniques de jeu originales (contrats à remplir en temps et coups limités, réactions en chaîne, sauvegarde de progression et extensions de gameplay).</p>
+                </div>
+                <div class="competences">
+                  <h4>Compétences acquises</h4>
+                  <div class="d-flex flex-wrap gap-3">
+                    <span class="badge">C</span> <span class="badge">Algorithmique</span> <span class="badge">Logique de jeu</span><span class="badge">Tableaux 2D & Matrices</span><span class="badge">Architecture logicielle</span><span class="badge">Détection de motifs</span><span class="badge">Gestion de Sauvegarde</span><span class="badge">IHM Console</span>
+                  </div>
+                </div>
+              </div>
+              <p class="indice">Cliquer pour voir le détail</p>
+            </div>
+            </article>
+          </div>
+
+          <div id="parachute">
+            <article class="card">
+            <div class="card-body">
+              <p class="date">2025-2026 · Mécanique</p>
+              <h3 class="card-title">Saut en parachute</h3>
+              <p class="card-text">Une simulation numérique en Python d'un saut en parachute.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <span class="badge">Python</span>
+              </div>
+              <div class="details">
+                <div>
+                  <h4>Objectif</h4>
+                  <p>Modéliser et simuler numériquement la trajectoire et la vitesse d'une parachutiste lors d'un saut en deux phases distinctes : la chute libre (régime de frottement laminaire) suivie de la descente freinée après ouverture du parachute (régime de frottement turbulent). 
+                    L'enjeu était de traduire un problème mécanique réel en équations différentielles, de les résoudre numériquement sous Python et d'analyser l'impact des paramètres physiques sur le mouvement.</p>
+                  </div>
+                <div>
+                  <h4>Réalisation</h4>
+                  <p>Simulation numérique en Python.</p>
+                </div>
+                <div class="competences">
+                  <h4>Compétences acquises</h4>
+                  <div class="d-flex flex-wrap gap-3">
+                    <span class="badge">Python</span> <span class="badge">Modélisation</span> <span class="badge">Simulation numérique</span><span class="badge"></span><span class="badge">Visualisation de données (Matplotlib)</span><span class="badge">Analyse paramétrique</span>
+                  </div>
+                </div>
+              </div>
+              <p class="indice">Cliquer pour voir le détail</p>
+            </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="col-12 sm:col-12 md:col-4 d-flex flex-column gap-5">
+          <div id="bip-bip">
+            <article class="card">
+            <div class="card-body">
+              <p class="date">2025-2026 . Électronique et embarqué</p>
+              <h3 class="card-title">Bip Bip ECE - Système de messagerie radio sans fil</h3>
+              <p class="card-text">Une radio messagerie sans fil avec des modules nRF24L01.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <span class="badge">nRF24L01</span> <span class="badge">EEPROM</span> <span class="badge">Arduino</span>
+              </div>
+              <div class="details">
+                <img src="assets/bip-bip-1.jpg" alt="Bip Bip ECE, vue du montage" />
+                <img src="assets/bip-bip-2.jpg" alt="Bip Bip ECE, vue de l'écran" />
+                <div>
+                  <h4>Objectif</h4>
+                  <p>Concevoir, assembler et valider un système complet de radiomessagerie bidirectionnelle autonome (deux bipeurs communicants). 
+                    Le projet consistait à souder et tester l'électronique sur circuit imprimé (PCB), puis à développer l'architecture logicielle embarquée permettant de composer, transmettre par ondes radio et afficher des messages textuels complets malgré les contraintes matérielles du module radio.</p>
+                </div>
+                <div>
+                  <h4>Architecture matérielle</h4>
+                  <p>Modules radio nRF24L01, carte Arduino, mémoire EEPROM.</p>
+                </div>
+                <div>
+                  <h4>Architecture logicielle</h4>
+                  <p>Programme en C.</p>
+                </div>
+                <div class="competences">
+                  <h4>Compétences acquises</h4>
+                  <div class="d-flex flex-wrap gap-3">
+                    <span class="badge">Communication radio</span> <span class="badge">Arduino Nano</span> <span class="badge">C</span> <span class="badge">Mémoire EEPROM</span><span class="badge">Proteus</span> <span class="badge">Tests unitaires matériels</span> <span class="badge">Encodeur rotatif & PWM</span> <span class="badge">Bus SPI & I²C</span> 
+                  </div>
+                </div>
+              </div>
+              <p class="indice">Cliquer pour voir le détail</p>
+            </div>
+            </article>
+          </div>
+
+          <div id="rlc">
+            <article class="card">
+            <div class="card-body">
+              <p class="date">2025-2026 · Électronique</p>
+              <h3 class="card-title">Circuit RLC perturbé</h3>
+              <p class="card-text">Une simulation en Python du filtrage et de la résonance d'un circuit RLC.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <span class="badge">Python</span>
+              </div>
+              <div class="details">
+                <div>
+                  <h4>Objectif</h4>
+                  <p>Modéliser et simuler numériquement le comportement d'un circuit électrique RLC série (résistance, bobine, condensateur) soumis à une tension d'alimentation réelle présentant des perturbations. 
+                    L'enjeu était de traduire un système physique en équations différentielles, de les résoudre à l'aide de schémas numériques sous Python, puis d'analyser les phénomènes de filtrage et de résonance.</p>
+                </div>
+                <div>
+                  <h4>Réalisation</h4>
+                  <p>Simulation en Python du filtrage et de la résonance dans un circuit RLC perturbé.</p>
+                </div>
+                <div class="competences">
+                  <h4>Compétences acquises</h4>
+                  <div class="d-flex flex-wrap gap-3">
+                    <span class="badge">Python</span> <span class="badge">Circuits RLC</span> <span class="badge">Filtrage</span> <span class="badge">Simulation numérique</span>
+                  </div>
+                </div>
+              </div>
+              <p class="indice">Cliquer pour voir le détail</p>
+            </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>Assya Rabhi - Portfolio 2026</p>
+      </div>
+    </footer>
+
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
